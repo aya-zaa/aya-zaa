@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=54ACBF&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Aya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20I%20build%20automation%20bots%20%26%20web%20apps&descAlignY=58&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=54ACBF&height=180&section=header&text=Hi%20%F0%9F%91%8B%2C%20I%27m%20Aya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20I%20build%20automation%20bots%20%26amp%3B%20web%20apps&descAlignY=58&descSize=17" width="100%"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3500&pause=1000&color=54ACBF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;I+build+automation+bots+%26+web+apps;Passionate+Web+Developer;Always+Learning+Something+New" />
 
