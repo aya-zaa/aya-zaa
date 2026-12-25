@@ -6,7 +6,7 @@
 
 <img src="https://i.pinimg.com/originals/54/bd/a3/54bda352b17744efa1f6898040455423.gif" width="280"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aya--zaanouni-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aya-zaanouni-47ab243b4)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aya-zaanouni-47ab243b4)
 [![ToothVision](https://img.shields.io/badge/ToothVision-live-54ACBF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://toothvision.pages.dev)
 
 </div>
@@ -40,13 +40,20 @@
 ### 🎨 Frontend
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css,js,threejs" />
 </p>
 
 ### ⚙️ Programming & Backend
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=cpp,java,php,mysql,python" />
+</p>
+
+Also: Java Swing desktop apps · GitHub Actions automation · REST APIs
+
+### 🛠️ Tools & Automation
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
 </p>
 
 ---
