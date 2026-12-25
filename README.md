@@ -31,7 +31,7 @@
 | 🦷 [**ToothVision**](https://github.com/aya-zaa/ToothVision) | Interactive 3D exploration of human teeth — detailed models, quiz, compare, eruption timeline, in English, French & Arabic. [Live site](https://toothvision.pages.dev) |
 | 📰 [**AniScoop**](https://github.com/aya-zaa/AniScoop) | Automated Arabic anime news bot publishing posts, carousels & trailers to Telegram and Instagram. |
 | 🧪 [**LabConsumables**](https://github.com/aya-zaa/LabConsumables) | Java Swing & MySQL desktop app for managing university lab consumables, TP sessions, stock and alerts. |
-| 🎓 [**ThesisTrack**](https://github.com/aya-zaa/ThesisTrack) | Web application for managing student theses and supervisor interactions. |
+
 
 ---
 
